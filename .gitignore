@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 .env
 .DS_Store
+
+# runtime learner memory
+agent/learner_model.json
